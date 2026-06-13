@@ -1,0 +1,166 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:#0f1923;
+    color:white;
+}
+
+header{
+    background:#ff4655;
+    padding:20px;
+    text-align:center;
+    display:grid;
+    gap:15px;
+}
+
+nav{
+    display:grid;
+    grid-auto-flow:column;
+    justify-content:center;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#0f1923;
+}
+
+.hero{
+    height:400px;
+    background:url("../imagens/banner.jpg") center/cover;
+    display:grid;
+    place-items:center;
+}
+
+.hero div{
+    background:rgba(0,0,0,.6);
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:3rem;
+}
+
+.noticias{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:#1a2430;
+    padding:25px;
+    border-radius:10px;
+}
+
+.agentes-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.agente{
+    background:#1a2430;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+}
+
+.agente img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.agente h3,
+.agente p{
+    padding:10px;
+}
+
+.armas-container{
+    display:grid;
+    gap:30px;
+    padding:30px;
+}
+
+.arma-card{
+    display:grid;
+    grid-template-columns:350px 1fr;
+    background:#1a2430;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.arma-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.arma-info{
+    padding:25px;
+}
+
+.arma-info h2{
+    margin-bottom:10px;
+}
+
+.arma-info p{
+    margin-bottom:15px;
+}
+
+.arma-info ul{
+    padding-left:20px;
+}
+
+.sobre-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    padding:30px;
+}
+
+.info{
+    background:#1a2430;
+    padding:25px;
+    border-radius:10px;
+}
+
+footer{
+    background:#111827;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    nav{
+        grid-auto-flow:row;
+    }
+
+    .noticias{
+        grid-template-columns:1fr;
+    }
+
+    .sobre-grid{
+        grid-template-columns:1fr;
+    }
+
+    .arma-card{
+        grid-template-columns:1fr;
+    }
+}
